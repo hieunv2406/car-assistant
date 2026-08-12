@@ -1,3 +1,3 @@
 module car-assistant
 
-go 1.26.5
+go 1.23.5
